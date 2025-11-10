@@ -1,0 +1,49 @@
+
+:root{
+  --accent: #3b82f6;
+  --bg: #f8fafc;
+}
+body{
+  background: var(--bg);
+  color: #0f172a;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+.card-modern{
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+}
+.product-grid .card-modern img{
+  height:180px;
+  object-fit:cover;
+  border-top-left-radius:12px;
+  border-top-right-radius:12px;
+}
+.kpi{
+  border-radius:10px;
+  padding:16px;
+  background:white;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.05);
+}
+.admin-layout{
+  display:flex;
+  gap:20px;
+}
+.admin-sidebar{
+  width:240px;
+  min-height:400px;
+  background:white;
+  padding:16px;
+  border-radius:8px;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.04);
+}
+.admin-content{
+  flex:1;
+}
+.footer{
+  background:#0b1220;
+  color:#fff;
+  padding:24px 0;
+  margin-top:40px;
+}
+
